@@ -9,6 +9,7 @@ No sign-ups, no tracking, open source (MIT).
 | Habit Streak Tracker | Check a habit off each day and keep the streak going. | [Live](https://nohatenate.github.io/habit-streak-tracker/) | [Code](https://github.com/NoHateNate/habit-streak-tracker) |
 | Pomodoro Focus Timer | Run focus sessions with short and long breaks. | [Live](https://nohatenate.github.io/pomodoro-focus-timer/) | [Code](https://github.com/NoHateNate/pomodoro-focus-timer) |
 | Bill Splitter | Split a bill evenly or by order, and add a tip. | [Live](https://nohatenate.github.io/bill-splitter/) | [Code](https://github.com/NoHateNate/bill-splitter) |
+| Unit Converter | Convert length, weight, temperature, volume, and more. | [Live](https://nohatenate.github.io/unit-converter/) | [Code](https://github.com/NoHateNate/unit-converter) |
 
 ## Built with
 
