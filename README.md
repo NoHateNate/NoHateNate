@@ -1,16 +1,17 @@
-## Hi there 👋
+# Small, free web tools that run in your browser
 
-<!--
-**NoHateNate/NoHateNate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+No sign-ups, no tracking, open source (MIT).
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description | Live | Code |
+| --- | --- | --- | --- |
+| Habit Streak Tracker | Check a habit off each day and keep the streak going. | [Live](https://nohatenate.github.io/habit-streak-tracker/) | [Code](https://github.com/NoHateNate/habit-streak-tracker) |
+| Pomodoro Focus Timer | Run focus sessions with short and long breaks. | [Live](https://nohatenate.github.io/pomodoro-focus-timer/) | [Code](https://github.com/NoHateNate/pomodoro-focus-timer) |
+| Bill Splitter | Split a bill evenly or by order, and add a tip. | [Live](https://nohatenate.github.io/bill-splitter/) | [Code](https://github.com/NoHateNate/bill-splitter) |
+
+## Built with
+
+HTML, CSS, vanilla JavaScript, GitHub Pages.
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white)
