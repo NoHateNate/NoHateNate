@@ -4,9 +4,7 @@ Free, privacy-first tools that run in the browser. They share one indigo theme.
 
 Everything is free, open source (MIT), runs in the browser, with no sign-up and no tracking.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-3A42C5?style=flat)
-![Runs in the browser](https://img.shields.io/badge/runs-in%20the%20browser-3A42C5?style=flat)
-![Privacy: no tracking](https://img.shields.io/badge/privacy-no%20tracking-3A42C5?style=flat)
+![License: MIT](https://img.shields.io/badge/license-MIT-3A42C5?style=flat) ![Runs in the browser](https://img.shields.io/badge/runs-in%20the%20browser-3A42C5?style=flat) ![Privacy: no tracking](https://img.shields.io/badge/privacy-no%20tracking-3A42C5?style=flat)
 
 [Screenshot Search](#screenshot-search) · [Bill Splitter](#bill-splitter) · [Unit Converter](#unit-converter) · [Habit Streak Tracker](#habit-streak-tracker) · [Pomodoro Focus Timer](#pomodoro-focus-timer)
 
