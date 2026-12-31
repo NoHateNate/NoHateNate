@@ -1,59 +1,65 @@
 # NoHateNate
 
-Free, privacy-first tools that run in the browser. They share one indigo theme.
+Free, privacy-first tools that run in the browser.
 
-Everything is free, open source (MIT), runs in the browser, with no sign-up and no tracking.
+Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Everything is free and MIT licensed.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-3A42C5?style=flat) ![Runs in the browser](https://img.shields.io/badge/runs-in%20the%20browser-3A42C5?style=flat) ![Privacy: no tracking](https://img.shields.io/badge/privacy-no%20tracking-3A42C5?style=flat)
+![License: MIT](https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square)
+![Local-only](https://img.shields.io/badge/local--only-7C3AED?style=flat-square)
+![No accounts](https://img.shields.io/badge/accounts-none-7C3AED?style=flat-square)
+![No tracking](https://img.shields.io/badge/tracking-none-7C3AED?style=flat-square)
 
-[Screenshot Search](#screenshot-search) · [Bill Splitter](#bill-splitter) · [Unit Converter](#unit-converter) · [Habit Streak Tracker](#habit-streak-tracker) · [Pomodoro Focus Timer](#pomodoro-focus-timer)
+[Toolbox](https://nohatenate.github.io/) · [Screenshot Search](#screenshot-search) · [More tools](#more-tools) · [Sponsors](https://github.com/sponsors/NoHateNate)
 
-## Featured
+## Screenshot Search
 
-### [Screenshot Search](https://nohatenate.github.io/screenshot-search/)
+Search a folder of screenshots by the words inside the images. Text is read in the browser. Nothing is uploaded.
 
-Search a folder of screenshots by the words inside the images. Runs entirely in your browser. Your data never leaves your device.
+[Live](https://nohatenate.github.io/screenshot-search/) · [Code](https://github.com/NoHateNate/screenshot-search) · [Firefox add-on](https://addons.mozilla.org/addon/screenshot-search/)
 
-[Live](https://nohatenate.github.io/screenshot-search/) · [Code](https://github.com/NoHateNate/screenshot-search)
-
-<img width="820" alt="Desktop view after indexing six synthetic screenshots" src="https://raw.githubusercontent.com/NoHateNate/screenshot-search/main/docs/search-desktop.png">
+[![Screenshot Search finding an invoice among indexed screenshots](assets/screenshot-search.png)](https://nohatenate.github.io/screenshot-search/)
 
 ## More tools
 
-### [Bill Splitter](https://nohatenate.github.io/bill-splitter/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nohatenate.github.io/bill-splitter/"><img src="assets/bill-splitter.png" alt="Bill Splitter splitting an $84.50 bill with a 20% tip among 3 people"></a>
+      <p><strong>Bill Splitter</strong><br>
+      Split a restaurant bill with tip and tax, evenly or by what each person ordered.<br>
+      <a href="https://nohatenate.github.io/bill-splitter/">Live</a> · <a href="https://github.com/NoHateNate/bill-splitter">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nohatenate.github.io/unit-converter/"><img src="assets/unit-converter.png" alt="Unit Converter converting 1 meter to feet"></a>
+      <p><strong>Unit Converter</strong><br>
+      Convert length, weight, temperature, volume, area, speed, time, and data size as you type.<br>
+      <a href="https://nohatenate.github.io/unit-converter/">Live</a> · <a href="https://github.com/NoHateNate/unit-converter">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nohatenate.github.io/habit-streak-tracker/"><img src="assets/habit-streak-tracker.png" alt="Habit Streak Tracker with Read 20 minutes, Drink water, and Walk"></a>
+      <p><strong>Habit Streak Tracker</strong><br>
+      Check a habit off each day and keep the streak going. Habits stay in this browser.<br>
+      <a href="https://nohatenate.github.io/habit-streak-tracker/">Live</a> · <a href="https://github.com/NoHateNate/habit-streak-tracker">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nohatenate.github.io/pomodoro-focus-timer/"><img src="assets/pomodoro-focus-timer.png" alt="Pomodoro Focus Timer running a focus session, with two sessions counted today"></a>
+      <p><strong>Pomodoro Focus Timer</strong><br>
+      25-minute focus sessions, 5-minute short breaks, and a 15-minute long break after every 4 completed focus sessions.<br>
+      <a href="https://nohatenate.github.io/pomodoro-focus-timer/">Live</a> · <a href="https://github.com/NoHateNate/pomodoro-focus-timer">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-A tip calculator and bill splitter that splits a bill evenly, or by what each person ordered.
+## Toolbox
 
-[Live](https://nohatenate.github.io/bill-splitter/) · [Code](https://github.com/NoHateNate/bill-splitter)
+Every tool is listed on the homepage: [nohatenate.github.io](https://nohatenate.github.io/).
 
-<img width="820" alt="Even split of an $84.50 bill with a 20% tip shared by 3 people" src="https://raw.githubusercontent.com/NoHateNate/bill-splitter/main/docs/even-split-desktop.png">
-
-### [Unit Converter](https://nohatenate.github.io/unit-converter/)
-
-Convert length, weight, temperature, volume, area, speed, time, and data size. The result updates as you type.
-
-[Live](https://nohatenate.github.io/unit-converter/) · [Code](https://github.com/NoHateNate/unit-converter)
-
-<img width="820" alt="Unit Converter on a desktop layout, converting meters to feet" src="https://raw.githubusercontent.com/NoHateNate/unit-converter/main/docs/desktop.png">
-
-### [Habit Streak Tracker](https://nohatenate.github.io/habit-streak-tracker/)
-
-Check a habit off each day and keep the streak going, right in your browser.
-
-[Live](https://nohatenate.github.io/habit-streak-tracker/) · [Code](https://github.com/NoHateNate/habit-streak-tracker)
-
-<img width="820" alt="Habit Streak Tracker on a desktop, with Read 20 minutes, Drink water, and Walk and their recent check-ins" src="https://raw.githubusercontent.com/NoHateNate/habit-streak-tracker/main/docs/desktop.png">
-
-### [Pomodoro Focus Timer](https://nohatenate.github.io/pomodoro-focus-timer/)
-
-Runs 25-minute focus sessions, 5-minute short breaks, and a 15-minute long break after every 4 completed focus sessions.
-
-[Live](https://nohatenate.github.io/pomodoro-focus-timer/) · [Code](https://github.com/NoHateNate/pomodoro-focus-timer)
-
-<img width="820" alt="Desktop view of the timer ready for a focus session, with two sessions counted today" src="https://raw.githubusercontent.com/NoHateNate/pomodoro-focus-timer/main/docs/timer-desktop.png">
+[![Toolbox homepage listing the five browser tools](assets/toolbox-home.png)](https://nohatenate.github.io/)
 
 ## Support
 
-[GitHub Sponsors](https://github.com/sponsors/NoHateNate)
+If these tools save you time, you can [sponsor NoHateNate on GitHub](https://github.com/sponsors/NoHateNate).
 
-HTML, CSS, and JavaScript. No framework. Hosted on GitHub Pages.
+HTML, CSS, and JavaScript. Hosted on GitHub Pages.
