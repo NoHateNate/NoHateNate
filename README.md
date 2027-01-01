@@ -1,15 +1,19 @@
-# NoHateNate
-
-Free, privacy-first tools that run in the browser.
+<img src="assets/banner.png" alt="NoHateNate. Free, privacy-first browser tools." width="100%">
 
 Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Everything is free and MIT licensed.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square)
-![Local-only](https://img.shields.io/badge/local--only-7C3AED?style=flat-square)
-![No accounts](https://img.shields.io/badge/accounts-none-7C3AED?style=flat-square)
-![No tracking](https://img.shields.io/badge/tracking-none-7C3AED?style=flat-square)
+<p>
+  <img src="assets/badge-mit.png" alt="License: MIT" height="26">
+  <img src="assets/badge-local.png" alt="Runs local-only" height="26">
+  <img src="assets/badge-accounts.png" alt="Accounts: none" height="26">
+  <img src="assets/badge-tracking.png" alt="Tracking: none" height="26">
+</p>
+
+<img src="assets/palette.png" alt="Palette: #F8F0AC, #B2AF86, #6B3155, #580C29, #070000" height="28">
 
 [Toolbox](https://nohatenate.github.io/) · [Screenshot Search](#screenshot-search) · [More tools](#more-tools) · [Sponsors](https://github.com/sponsors/NoHateNate)
+
+![Palette divider](assets/rule.png)
 
 ## Screenshot Search
 
@@ -18,6 +22,8 @@ Search a folder of screenshots by the words inside the images. Text is read in t
 [Live](https://nohatenate.github.io/screenshot-search/) · [Code](https://github.com/NoHateNate/screenshot-search) · [Firefox add-on](https://addons.mozilla.org/addon/screenshot-search/)
 
 [![Screenshot Search finding an invoice among indexed screenshots](assets/screenshot-search.png)](https://nohatenate.github.io/screenshot-search/)
+
+![Palette divider](assets/rule.png)
 
 ## More tools
 
@@ -52,11 +58,15 @@ Search a folder of screenshots by the words inside the images. Text is read in t
   </tr>
 </table>
 
+![Palette divider](assets/rule.png)
+
 ## Toolbox
 
 Every tool is listed on the homepage: [nohatenate.github.io](https://nohatenate.github.io/).
 
 [![Toolbox homepage listing the five browser tools](assets/toolbox-home.png)](https://nohatenate.github.io/)
+
+![Palette divider](assets/rule.png)
 
 ## Support
 
