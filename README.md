@@ -2,10 +2,12 @@
 
 Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Everything is free and MIT licensed.
 
-<img src="assets/badge-mit.png" alt="License: MIT" height="26">
-<img src="assets/badge-local.png" alt="Runs local-only" height="26">
-<img src="assets/badge-accounts.png" alt="Accounts: none" height="26">
-<img src="assets/badge-tracking.png" alt="Tracking: none" height="26">
+<p>
+  <img src="assets/badge-mit.png" alt="License: MIT" height="26">
+  <img src="assets/badge-local.png" alt="Runs local-only" height="26">
+  <img src="assets/badge-accounts.png" alt="Accounts: none" height="26">
+  <img src="assets/badge-tracking.png" alt="Tracking: none" height="26">
+</p>
 
 <img src="assets/palette.png" alt="Palette: #F8F0AC, #B2AF86, #6B3155, #580C29, #070000" height="28">
 
