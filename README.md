@@ -9,8 +9,6 @@ Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Every
   <img src="assets/badge-tracking.png" alt="Tracking: none" height="26">
 </p>
 
-<img src="assets/palette.png" alt="Palette: #F8F0AC, #B2AF86, #6B3155, #580C29, #070000" height="28">
-
 [Toolbox](https://nohatenate.github.io/) · [Screenshot Search](#screenshot-search) · [More tools](#more-tools) · [Sponsors](https://github.com/sponsors/NoHateNate)
 
 ![Palette divider](assets/rule.png)
