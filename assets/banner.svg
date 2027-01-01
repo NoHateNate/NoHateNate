@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-label="NoHateNate. Free, privacy-first browser tools.">
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070000"/>
+      <stop offset="0.55" stop-color="#580C29"/>
+      <stop offset="1" stop-color="#6B3155"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F0AC" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#B2AF86" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6B3155" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" seed="402" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.32"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" fill="#070000"/>
+  <rect width="1600" height="520" fill="url(#wash)" opacity="0.88"/>
+  <polygon points="880,40 1640,-40 1640,280 1000,330" fill="#6B3155" filter="url(#soft)" opacity="0.45"/>
+  <polygon points="610,-20 930,-20 350,540 40,540" fill="#580C29" filter="url(#soft)" opacity="0.5"/>
+  <polygon points="-40,70 350,-20 1640,220 1240,330 80,200" fill="url(#beam)" filter="url(#soft)" opacity="0.92"/>
+  <polygon points="40,250 1640,410 1560,540 -20,380" fill="#B2AF86" filter="url(#soft)" opacity="0.38"/>
+  <polygon points="1120,530 1310,530 1620,150 1460,120" fill="#F8F0AC" filter="url(#soft)" opacity="0.28"/>
+  <rect width="1600" height="520" filter="url(#grain)" opacity="0.58"/>
+  <text x="88" y="230" fill="#F8F0AC" font-family="Inter, Helvetica, Arial, sans-serif" font-size="92" font-weight="700">NoHateNate</text>
+  <text x="88" y="286" fill="#B2AF86" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="500">Free, privacy-first browser tools</text>
+  <text x="88" y="328" fill="#D2C6A8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18">Local-only  ·  No accounts  ·  No tracking</text>
+  <g transform="translate(1188,448)">
+    <rect x="0" y="0" width="54" height="18" rx="3" fill="#F8F0AC"/>
+    <rect x="64" y="0" width="54" height="18" rx="3" fill="#B2AF86"/>
+    <rect x="128" y="0" width="54" height="18" rx="3" fill="#6B3155"/>
+    <rect x="192" y="0" width="54" height="18" rx="3" fill="#580C29"/>
+    <rect x="256" y="0" width="54" height="18" rx="3" fill="#070000" stroke="#B2AF86"/>
+  </g>
+</svg>
