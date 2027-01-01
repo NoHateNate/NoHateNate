@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-light.png" alt="NoHateNate. Free, privacy-first browser tools." width="100%">
-</picture>
+<img src="assets/banner.png" alt="NoHateNate. Free, privacy-first browser tools." width="100%">
 
 Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Everything is free and MIT licensed.
 
