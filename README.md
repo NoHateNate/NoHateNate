@@ -2,12 +2,12 @@
 
 Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Everything is free and MIT licensed.
 
-![License: MIT](assets/badge-mit.png)
-![Runs local-only](assets/badge-local.png)
-![Accounts: none](assets/badge-accounts.png)
-![Tracking: none](assets/badge-tracking.png)
+<img src="assets/badge-mit.png" alt="License: MIT" height="26">
+<img src="assets/badge-local.png" alt="Runs local-only" height="26">
+<img src="assets/badge-accounts.png" alt="Accounts: none" height="26">
+<img src="assets/badge-tracking.png" alt="Tracking: none" height="26">
 
-![Palette: #F8F0AC, #B2AF86, #6B3155, #580C29, #070000](assets/palette.png)
+<img src="assets/palette.png" alt="Palette: #F8F0AC, #B2AF86, #6B3155, #580C29, #070000" height="28">
 
 [Toolbox](https://nohatenate.github.io/) · [Screenshot Search](#screenshot-search) · [More tools](#more-tools) · [Sponsors](https://github.com/sponsors/NoHateNate)
 
