@@ -13,6 +13,16 @@ Each tool is local-only: no accounts, no telemetry, and no cloud tracking. Every
 
 ![Palette divider](assets/rule.png)
 
+## New: Freefall
+
+[![Freefall. Local computer-use agent. $0. No accounts.](assets/freefall-banner.jpg)](https://github.com/NoHateNate/freefall)
+
+A free, local-only Windows voice agent that sees your screen and clicks and types for you. Hold F9 to talk, F8 to stop, or move the mouse to take over. Runs a local Ollama vision model. No accounts, no tracking, $0.
+
+[Code](https://github.com/NoHateNate/freefall)
+
+![Palette divider](assets/rule.png)
+
 ## Screenshot Search
 
 Search a folder of screenshots by the words inside the images. Text is read in the browser. Nothing is uploaded.
